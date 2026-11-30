@@ -99,6 +99,7 @@ async def test_sensors_show_nearest_stations(
     assert first.attributes[ATTR_LATITUDE] == 45.1
     assert first.attributes[ATTR_LONGITUDE] == 4.2
     assert first.attributes["status"] == "available"
+    assert first.attributes["address"] == "1 Example Street, 00000 Exampleville"
 
     second = hass.states.get(STATION_2)
     assert second.state == "Example Slow (Example Avenue) · 7 kW · 0.9 km · full"
