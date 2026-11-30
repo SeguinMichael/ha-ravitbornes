@@ -14,7 +14,7 @@
 - **Consolidation IRVE du PAN encore en bêta** : colonnes et règles susceptibles de changer ; le mode local refuse un fichier sans les colonnes attendues (avertissement dans le journal), le mode en ligne renverrait simplement aucun prix. Surveiller.
 - **Capteur « en charge »** : le sélecteur n'accepte que des `binary_sensor` allumés pendant la recharge ; vérifier au mini-spike Android Auto quel capteur le companion app ou la voiture fournit réellement (s'il s'agit d'un `sensor` à états, il faudra l'accepter).
 - **Mode local, à valider en vrai** : séparateur et booléens du vrai CSV, temps de lecture et mémoire sur Raspberry Pi.
-- **Qualité des tarifs IRVE** : champ texte libre, souvent vide ; seul « x €/kWh » est lu. Mesurer sur de vrais trajets la part de bornes avec prix, et le décalage avec le prix réel (contrat eMSP).
+- **Qualité des tarifs IRVE** : champ texte libre, souvent vide ; seul « x €/kWh » est lu. Premier cas réel (2026-11-30) : une station d'un grand réseau DC, 14 points de charge, `tarification` vide partout, y compris dans les lignes récentes issues de QualiCharge ; doublons entre deux jeux sources malgré la déduplication du PAN (sans effet sur le prix). Mesurer sur de vrais trajets la part de bornes avec prix, et le décalage avec le prix réel (contrat eMSP).
 - **Toucher une ligne → confirmation → guidage** (demande utilisateur, 2026-10-25) : à valider au mini-spike Android Auto (écran « Navigation » du companion app, confirmation ou non ; sinon notification voiture avec action « Y aller »).
 
 ## Évolutions envisagées
